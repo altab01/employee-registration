@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: Employee Registration System - Dev
+  datasource:
+    url: jdbc:mysql://localhost:3306/employee_db_dev
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.MySQL8Dialect
+  jackson:
+    serialization:
+      indent-output: true
+
+server:
+  port: 8080
+
+jwt:
+  secret: "dev-secret-key-for-testing-only-change-in-production-minimum-256-bits"
+  expiration: 86400000
